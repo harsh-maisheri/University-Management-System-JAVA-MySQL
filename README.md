@@ -1,44 +1,84 @@
 # College Admission Portal
 
-An academic Java desktop project for university administration. The source code is organized as a NetBeans/Ant project and includes screens for student and teacher records, examinations, marks, and fee information.
+A Java-based desktop application designed to simplify and manage essential college administration activities. The system provides a centralized interface for managing student and teacher records, examinations, marks, fee structures, and login access.
 
-## Technology
+## Overview
 
-- Java
-- Swing (desktop interface)
-- MySQL
-- Apache Ant / NetBeans project files
+The College Admission Portal is an academic project developed to demonstrate how Java desktop applications can support day-to-day college management operations. It uses a graphical user interface to organize administrative information and connects to a MySQL database for data management.
 
-## Setup
+## Features
 
-1. Install a JDK and MySQL.
-2. Create a local MySQL database named `universitymanagementsystem`.
-3. Configure the database connection using the environment variables below.
-4. Import the repository into NetBeans as an existing Java/Ant project.
-5. Create the database tables expected by the application. A schema or seed-data script is not included in this repository.
-6. Run the application's login screen from NetBeans.
+- **Login System** – Provides a login interface to access the application.
+- **Student Management** – Screens for managing student-related information.
+- **Teacher Management** – Screens for maintaining teacher records.
+- **Examination Management** – Provides examination-related functionality.
+- **Marks Management** – Screens for managing student marks.
+- **Fee Management** – Includes fee structure information.
 
-Required environment variables:
+## Technologies Used
 
-- `DB_URL` — JDBC URL, for example `jdbc:mysql:///universitymanagementsystem`
-- `DB_USER` — local MySQL username
-- `DB_PASSWORD` — local MySQL password
+| Technology | Purpose |
+|---|---|
+| Java | Application development |
+| Java Swing | Desktop graphical user interface |
+| MySQL | Database management |
+| Apache Ant | Project build automation |
+| NetBeans IDE | Development environment |
 
-Do not commit real credentials. The project is an educational demonstration and should not be used with real student records or deployed as a production admissions system.
+## Project Structure
 
-## Main areas
+The project follows a NetBeans/Apache Ant Java project structure. It includes Java source files, application forms, build configuration files, and supporting project resources.
 
-- Student and teacher records
-- Examination and marks screens
-- Fee structure
-- Login screen
+## Getting Started
 
-## Academic context
+### Prerequisites
 
-Created as an academic project. Add the course, term, teammate names, and your specific contribution here before using this repository as a resume sample.
+- Java Development Kit (JDK)
+- MySQL Server
+- NetBeans IDE
+- Apache Ant (if not managed through NetBeans)
 
-## Known limitations
+### Installation and Setup
 
-- The database schema and sample data are not included.
-- Authentication and database queries are learning-project code and need security review before any real-world use.
-- Add screenshots and a short demo after confirming the application runs with a local database.
+1. Clone or download this repository.
+2. Open NetBeans IDE.
+3. Select **File → Open Project** and choose the project folder.
+4. Create a MySQL database named `universitymanagementsystem`.
+5. Configure the database connection with your local MySQL credentials.
+6. Ensure the database tables required by the application are created.
+7. Build and run the application from NetBeans.
+
+### Database Configuration
+
+The application expects a MySQL database named:
+
+`universitymanagementsystem`
+
+Example JDBC connection:
+
+`jdbc:mysql:///universitymanagementsystem`
+
+Configure the database connection according to your local MySQL setup. Do not commit database passwords or other sensitive credentials.
+
+**Note:** A database schema and sample data are not currently included in this repository. The required tables must be created before the application can run successfully.
+
+## Learning Outcomes
+
+This project demonstrates practical experience with:
+
+- Java application development
+- Object-oriented programming concepts
+- Building desktop interfaces using Java Swing
+- Connecting Java applications with MySQL
+- Organizing and managing application data
+- Working with NetBeans and Apache Ant
+
+## Limitations
+
+- Database schema and sample records are not included.
+- The application is intended for academic and learning purposes.
+- Authentication and database operations may require additional security improvements before production use.
+
+## Project Type
+
+Academic Project | Java Desktop Application | College Administration System
